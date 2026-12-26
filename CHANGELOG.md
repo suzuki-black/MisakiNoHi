@@ -2,9 +2,9 @@
 
 形式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/)、バージョンは [SemVer](https://semver.org/lang/ja/) に従う。
 
-## [0.1.0] - 未公開
+## [0.0.1] - 2026-12-26
 
-First release. / 最初の公開版。
+First release. / 最初の版。
 
 - Opening, 10 scenes and an end roll. / オープニング、10 シーン、エンドロール。
 - Tested in openMSX 22.0 with 256 KB and 512 KB of RAM. Not tested on real hardware. / openMSX 22.0 の RAM 256KB と 512KB で確認。実機では未確認。
