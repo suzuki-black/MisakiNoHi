@@ -63,7 +63,7 @@ If the ROM type is not detected, add `-romtype ASCII16-X`.
 - **Illustrations:** Microsoft Copilot (edited and animated for this game)
 - **Tools:** Python, FFmpeg, pasmo, openMSX
 
-The game was made with an interactive movie maker for the MSX turboR by the same author. The maker is not public yet.
+The game was made with [Interactive Movie Maker (prototype)](https://github.com/suzuki-black/InteractiveMovieMakerProto), a tool for the MSX turboR by the same author. The maker is public under the MIT license, and this game is its sample.
 
 ### License
 **MIT** © 2026 suzuki-black. See [LICENSE](LICENSE).
@@ -113,7 +113,7 @@ ROM の形式が見分けられないときは、`-romtype ASCII16-X` を付け�
 - **イラスト:** Microsoft Copilot(このゲームのために加工して動かしています)
 - **制作の道具:** Python、FFmpeg、pasmo、openMSX
 
-同じ作者の、MSX turboR 用インタラクティブムービー制作ツールで作りました。ツールはまだ公開していません。
+同じ作者の、MSX turboR 用インタラクティブムービー制作ツール [Interactive Movie Maker (prototype)](https://github.com/suzuki-black/InteractiveMovieMakerProto) で作りました。ツールは MIT ライセンスで公開しています。このゲームは、そのサンプルでもあります。
 
 ### ライセンス
 **MIT** © 2026 suzuki-black。[LICENSE](LICENSE) を参照。
